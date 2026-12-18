@@ -547,6 +547,27 @@ body{ padding-top:54px; }
   .sw-btn .sw-em{ font-size:17px; }
 }
 
+
+/* ── CTP: get-started steps, plans, FAQ (2026-12-18) ── */
+.ctp-steps{max-width:820px;margin:48px auto 0;display:grid;gap:14px}
+.ctp-step{display:flex;gap:18px;align-items:flex-start;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px 22px;box-shadow:0 1px 2px rgba(15,23,42,.04)}
+.ctp-num{flex:0 0 40px;height:40px;border-radius:50%;background:var(--brand,#00C87A);color:#fff;font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center}
+.ctp-step-title{font-weight:700;color:var(--text2);font-size:17px;margin:2px 0 6px}
+.ctp-step-desc{color:var(--muted);font-size:14.5px;line-height:1.6;margin:0}
+.ctp-step-btn{display:inline-block;margin-top:12px;background:var(--brand,#00C87A);color:#fff;font-weight:700;font-size:14px;padding:10px 18px;border-radius:10px;text-decoration:none}
+.ctp-step-btn:hover{background:var(--brand2,#059669)}
+.ctp-help{text-align:center;margin-top:26px;font-size:14px;color:var(--muted)}
+.ctp-help a,.ctp-disclaimer a{color:var(--brand2,#059669);font-weight:600}
+.ctp-plans{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));max-width:760px;margin-left:auto;margin-right:auto}
+.ctp-faq{max-width:820px;margin:40px auto 0;display:grid;gap:10px}
+.ctp-faq details{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px 20px}
+.ctp-faq summary{cursor:pointer;font-weight:700;color:var(--text2);font-size:16px;list-style:none}
+.ctp-faq summary::-webkit-details-marker{display:none}
+.ctp-faq summary::after{content:'+';float:right;color:var(--brand,#00C87A);font-weight:800}
+.ctp-faq details[open] summary::after{content:'−'}
+.ctp-faq p{color:var(--muted);font-size:14.5px;line-height:1.65;margin:10px 0 0}
+.ctp-disclaimer{max-width:820px;margin:28px auto 0;text-align:center;font-size:12.5px;color:var(--muted);line-height:1.6}
+@media (max-width:600px){.ctp-step{padding:16px}.ctp-num{flex-basis:34px;height:34px;font-size:16px}}
 </style>
 </head>
 <body>
@@ -1336,142 +1357,200 @@ body{ padding-top:54px; }
   <section class="hero">
     <div class="hero-grid"></div>
     <div class="hero-inner">
-      <div class="hero-badge a0"><span class="badge-dot"></span> Automated Forex Trading Engine</div>
+      <div class="hero-badge a0"><span class="badge-dot"></span> Gold &amp; Forex Trading Robot</div>
       <h1 class="hero-h1 a1">
-        One Engine.<br>
-        <span class="g">Every Market Condition.</span>
+        Your Trading Robot.<br>
+        <span class="g">Running 24/7 on Your Own Account.</span>
       </h1>
       <p class="hero-sub a2">
-        CTP Adaptive AI connects to your own MetaTrader account and adjusts its entries, stop-loss, and take-profit to current market conditions — instead of running one fixed strategy blind. We'd rather show you than ask you to trust us: every signal, entry, and outcome is posted live, wins and losses included.
+        CTP Adaptive AI connects to your own MetaTrader 5 account and trades gold and forex by clear rules, day and night. Every trade has a stop loss, your money never leaves your broker account, and you can stop it anytime.
       </p>
       <div class="hero-btns a3">
-        <a href="https://ctp-api-production.up.railway.app/" target="_blank" class="btn-hero">📈 Start 7-Day Free Trial</a>
+        <a href="#ctp-start" class="btn-hero">🎁 Get CTP Free with IC Markets</a>
         <a href="#ctp-features" class="btn-hero-out">✦ How It Works</a>
       </div>
       <div class="stats a4">
-        <div class="stat"><div class="stat-n" data-target="8" data-suf="">0</div><div class="stat-l">Currency Pairs Monitored</div></div>
-        <div class="stat"><div class="stat-n">24/7</div><div class="stat-l">Automated Market Scanning</div></div>
-        <div class="stat"><div class="stat-n">MT5</div><div class="stat-l">Direct Account Connection</div></div>
-        <div class="stat"><div class="stat-n">7-Day</div><div class="stat-l">Free Trial</div></div>
+        <div class="stat"><div class="stat-n">2</div><div class="stat-l">Engines: Gold + Forex</div></div>
+        <div class="stat"><div class="stat-n">24/7</div><div class="stat-l">Automated Trading</div></div>
+        <div class="stat"><div class="stat-n">MT5</div><div class="stat-l">Your Own Account</div></div>
+        <div class="stat"><div class="stat-n">1%</div><div class="stat-l">Normal Forex Risk per Trade</div></div>
       </div>
     </div>
   </section>
 
-  <!-- FEATURES -->
+  <!-- HOW IT WORKS -->
   <section class="sec feat-sec" id="ctp-features">
     <div class="inner">
       <div class="fade-up tc">
-        <div class="tag tag-g">Built for Transparency</div>
-        <h2 class="st">Adaptive by Design,<br>Verifiable by Nature.</h2>
-        <p class="ss">No black box, no pooled fund, no promises to "trust the process." The engine trades on your own account and its performance is public.</p>
+        <div class="tag tag-g">How It Works</div>
+        <h2 class="st">Simple. Protected.<br>In Your Control.</h2>
+        <p class="ss">CTP runs two dedicated engines on your own MT5 account. You choose the risk, you can watch every trade live, and you can stop it with one switch.</p>
       </div>
 
       <div class="feat-grid" style="margin-top:60px;">
 
         <div class="fc fade-up">
-          <span class="fc-em">🧠</span>
-          <div class="fc-title">Adaptive Entries &amp; Exits</div>
-          <p class="fc-desc">Entry price, stop-loss, and take-profit are recalculated against current volatility and price action on every cycle — not fixed pips baked into one static strategy.</p>
+          <span class="fc-em">🥇</span>
+          <div class="fc-title">Dedicated Gold Engine</div>
+          <p class="fc-desc">Follows the daily trend and enters only on confirmed breakouts. It locks in a small profit after +1R, exits false breakouts within 2 hours, and closes before the weekend.</p>
+          <span class="fc-tag ft-g">XAUUSD</span>
         </div>
 
         <div class="fc fade-up">
-          <span class="fc-em">📡</span>
-          <div class="fc-title">Live, Transparent Performance</div>
-          <p class="fc-desc">Every trade the engine takes is visible in real time on a public dashboard and live channel — real signals, real entries, real outcomes, losses included.</p>
-          <span class="fc-tag ft-g">Nothing Hidden</span>
+          <span class="fc-em">📈</span>
+          <div class="fc-title">Smart Trend for Forex</div>
+          <p class="fc-desc">Buys strong dips in rising markets and sells sharp rallies in falling markets, then takes profit as price returns to normal. Every setup is scored and only the strongest are traded.</p>
         </div>
 
         <div class="fc fade-up">
           <span class="fc-em">🛡️</span>
-          <div class="fc-title">Built-In Risk Control</div>
-          <p class="fc-desc">A fixed dollar risk on every trade plus a correlated-pairs cap, so exposure to related currencies never silently stacks up across open positions.</p>
-          <span class="fc-tag ft-g">Correlation-Aware</span>
+          <div class="fc-title">A Stop Loss on Every Trade</div>
+          <p class="fc-desc">Forex risk is a simple choice: 1% of your balance per trade (normal, recommended) or 5% (higher risk). Exposure control stops related currency pairs from stacking up.</p>
+          <span class="fc-tag ft-g">You Choose the Risk</span>
         </div>
 
         <div class="fc fade-up">
           <span class="fc-em">🔗</span>
-          <div class="fc-title">Direct MetaTrader Connection</div>
-          <p class="fc-desc">Connects straight to your own MT5 account. Trades execute in an account you control — funds are never pooled or held by us.</p>
+          <div class="fc-title">Your Account, Your Money</div>
+          <p class="fc-desc">CTP connects to your own MT5 account at your broker. Your money stays there: we never hold it, and the robot can trade but cannot withdraw.</p>
           <span class="fc-tag ft-teal">Non-Custodial</span>
         </div>
 
         <div class="fc fade-up">
-          <span class="fc-em">🔍</span>
-          <div class="fc-title">Continuous Multi-Pair Scanning</div>
-          <p class="fc-desc">The engine re-analyzes the market on a fixed cycle around the clock, watching multiple currency pairs at once for fresh, high-quality setups.</p>
+          <span class="fc-em">📰</span>
+          <div class="fc-title">News Protection</div>
+          <p class="fc-desc">Pauses new trades 30 minutes before and after major economic news, when prices can jump without warning.</p>
         </div>
 
         <div class="fc fade-up">
-          <span class="fc-em">✅</span>
-          <div class="fc-title">Try Before You Subscribe</div>
-          <p class="fc-desc">Every plan starts with a 7-day free trial on your own account, so you can watch the engine work before committing.</p>
+          <span class="fc-em">📱</span>
+          <div class="fc-title">Watch It Live, Stop It Anytime</div>
+          <p class="fc-desc">Your dashboard shows what the robot is analysing and every trade it takes, wins and losses included. One switch pauses new trades; open trades keep their stop loss.</p>
         </div>
 
       </div>
     </div>
   </section>
 
-  <!-- PRICING -->
-  <section class="sec price-sec" id="ctp-pricing">
+  <!-- GET STARTED -->
+  <section class="sec price-sec" id="ctp-start">
+    <div class="inner">
+      <div class="fade-up tc">
+        <div class="tag tag-g">Get Started</div>
+        <h2 class="st">Get CTP Free<br>in 6 Simple Steps.</h2>
+        <p class="ss">Open your IC Markets account through our partner link and the robot is free. It takes about a day, mostly waiting for IC Markets to verify you.</p>
+      </div>
+
+      <div class="ctp-steps fade-up">
+        <div class="ctp-step">
+          <div class="ctp-num">1</div>
+          <div class="ctp-step-body">
+            <div class="ctp-step-title">Open an IC Markets account through our link</div>
+            <p class="ctp-step-desc">Choose a <strong>Raw Spread</strong> account on <strong>MetaTrader 5</strong>. Opening it through this link is what makes CTP free for you.</p>
+            <a class="ctp-step-btn" href="https://ic.com/?camp=95978" target="_blank" rel="noopener">Open IC Markets Account →</a>
+          </div>
+        </div>
+        <div class="ctp-step">
+          <div class="ctp-num">2</div>
+          <div class="ctp-step-body">
+            <div class="ctp-step-title">Verify your identity</div>
+            <p class="ctp-step-desc">Upload your ID and a proof of address in the IC Markets client area. Approval usually takes less than a day.</p>
+          </div>
+        </div>
+        <div class="ctp-step">
+          <div class="ctp-num">3</div>
+          <div class="ctp-step-body">
+            <div class="ctp-step-title">Deposit at least $300</div>
+            <p class="ctp-step-desc">We recommend $500 or more, so the robot can size every trade properly.</p>
+          </div>
+        </div>
+        <div class="ctp-step">
+          <div class="ctp-num">4</div>
+          <div class="ctp-step-body">
+            <div class="ctp-step-title">Create your CTP account</div>
+            <p class="ctp-step-desc">Sign up with your email. It only takes a minute.</p>
+            <a class="ctp-step-btn" href="https://ctp-api-production.up.railway.app/" target="_blank" rel="noopener">Create CTP Account →</a>
+          </div>
+        </div>
+        <div class="ctp-step">
+          <div class="ctp-num">5</div>
+          <div class="ctp-step-body">
+            <div class="ctp-step-title">Request free access</div>
+            <p class="ctp-step-desc">On your CTP dashboard, enter your MT5 account number and server (for example ICMarketsSC-MT5-3) and press <strong>Request free access</strong>.</p>
+          </div>
+        </div>
+        <div class="ctp-step">
+          <div class="ctp-num">6</div>
+          <div class="ctp-step-body">
+            <div class="ctp-step-title">We check it, you press Start</div>
+            <p class="ctp-step-desc">We confirm your account within 24 hours. Then connect your MT5 account in <strong>Bot Control</strong>, choose your risk, and press <strong>Start</strong>.</p>
+          </div>
+        </div>
+      </div>
+
+      <p class="fade-up ctp-help">Already have an IC Markets account, or using another broker? <a href="https://t.me/commercialtech" target="_blank" rel="noopener">Message us on Telegram</a> and we'll help you.</p>
+    </div>
+  </section>
+
+  <!-- PLANS -->
+  <section class="sec feat-sec" id="ctp-pricing">
     <div class="inner">
       <div class="fade-up tc">
         <div class="tag tag-g">Plans</div>
-        <h2 class="st">Simple Plans,<br>Real Performance.</h2>
-        <p class="ss">Every plan connects to your own MetaTrader account. Monthly billing in USD — start with a 7-day free trial.</p>
+        <h2 class="st">Free with IC Markets.</h2>
+        <p class="ss">Every plan runs on your own MetaTrader 5 account.</p>
       </div>
-      <div class="price-grid fade-up">
+      <div class="price-grid fade-up ctp-plans">
 
-        <!-- STARTER -->
-        <div class="pc">
-          <div class="pc-name">CTP Adaptive — Starter</div>
-          <div class="pc-price"><sup>$</sup>49<sub>/month</sub></div>
-          <p class="pc-note">Getting started</p>
-          <p class="pc-desc">For traders who want to see the engine work on a focused set of pairs before scaling up.</p>
-          <ul class="pc-list">
-            <li>Up to 3 currency pairs</li>
-            <li>Adaptive entries, stop-loss &amp; take-profit</li>
-            <li>Fixed-risk position sizing per trade</li>
-            <li>Correlated-pairs exposure cap</li>
-            <li>Live performance dashboard</li>
-            <li>Email support</li>
-            <li class="no">Priority support &amp; onboarding call</li>
-          </ul>
-          <a class="pc-btn o" href="https://ctp-api-production.up.railway.app/" target="_blank">Start Free Trial →</a>
-        </div>
-
-        <!-- PRO -->
         <div class="pc feat">
-          <div class="pc-popular">Most Popular</div>
-          <div class="pc-name">CTP Adaptive — Pro</div>
-          <div class="pc-price"><sup>$</sup>99<sub>/month</sub></div>
-          <p class="pc-note">For active traders</p>
-          <p class="pc-desc">Full pair coverage for traders who want the engine scanning the whole board, not just a few pairs.</p>
+          <div class="pc-popular">Recommended</div>
+          <div class="pc-name">CTP with IC Markets</div>
+          <div class="pc-price"><sup>$</sup>0<sub>/month</sub></div>
+          <p class="pc-note">When you open IC Markets through our link</p>
+          <p class="pc-desc">The full robot, free for as long as you trade with your IC Markets account.</p>
           <ul class="pc-list">
-            <li>Everything in Starter</li>
-            <li>Up to 8 currency pairs</li>
-            <li>Priority email support</li>
-            <li class="no">Dedicated onboarding call</li>
+            <li>Gold engine + Smart Trend forex</li>
+            <li>1% or 5% forex risk per trade</li>
+            <li>Stop loss on every trade</li>
+            <li>Live dashboard &amp; trade history</li>
+            <li>Telegram support</li>
           </ul>
-          <a class="pc-btn p" href="https://ctp-api-production.up.railway.app/" target="_blank">Start Free Trial →</a>
+          <a class="pc-btn p" href="#ctp-start">Get Started Free →</a>
         </div>
 
-        <!-- ELITE -->
         <div class="pc">
-          <div class="pc-name">CTP Adaptive — Elite</div>
-          <div class="pc-price"><sup>$</sup>199<sub>/month</sub></div>
-          <p class="pc-note">White-glove service</p>
-          <p class="pc-desc">Everything in Pro, plus direct access to the team for setup, questions, and ongoing support.</p>
+          <div class="pc-name">Other MT5 brokers</div>
+          <div class="pc-price" style="font-size:34px">Contact us</div>
+          <p class="pc-note">Using a different broker?</p>
+          <p class="pc-desc">CTP works with any MetaTrader 5 broker. Message us and we'll find the right plan for you.</p>
           <ul class="pc-list">
-            <li>Everything in Pro</li>
-            <li>Dedicated onboarding call</li>
-            <li>Priority direct-line support</li>
-            <li>Early access to new features</li>
+            <li>Same robot and protections</li>
+            <li>Help connecting your account</li>
           </ul>
-          <a class="pc-btn o" href="https://ctp-api-production.up.railway.app/" target="_blank">Start Free Trial →</a>
+          <a class="pc-btn o" href="https://t.me/commercialtech" target="_blank" rel="noopener">Message Us on Telegram →</a>
         </div>
 
       </div>
-      <p class="fade-up" style="text-align:center;margin-top:28px;font-size:13px;color:var(--muted);">Forex trading carries risk and past performance does not guarantee future results. Trade with capital you can afford to risk. Billed monthly in USD · Cancel anytime. <a href="https://ctp-api-production.up.railway.app/terms" target="_blank" style="color:var(--muted);text-decoration:underline;">Read the full Terms of Service &amp; Risk Disclosure</a>.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec price-sec" id="ctp-faq">
+    <div class="inner">
+      <div class="fade-up tc">
+        <div class="tag tag-g">Questions</div>
+        <h2 class="st">Good to Know.</h2>
+      </div>
+      <div class="ctp-faq fade-up">
+        <details><summary>Is my money safe?</summary><p>Your money stays in your own IC Markets account. CTP only places and manages trades through MetaTrader 5; it cannot withdraw. Trading itself carries risk, so the value of your account can go down as well as up.</p></details>
+        <details><summary>How much do I need to start?</summary><p>At least $300. We recommend $500 or more, so the robot can size every trade properly.</p></details>
+        <details><summary>How much risk does it take?</summary><p>For forex you choose 1% of your balance per trade (normal) or 5% (higher risk). The gold engine uses its own fixed rules: up to 10% of the balance per trade, always with a stop loss, and it pauses for the rest of the month if that month's gold losses reach 35%.</p></details>
+        <details><summary>Can I stop it anytime?</summary><p>Yes. One switch on your dashboard stops new trades. Open trades keep their stop loss, or you can close them yourself in MT5.</p></details>
+        <details><summary>Is profit guaranteed?</summary><p>No. No trading robot can promise profit. There will be losing trades and losing weeks; the rules are built to keep losses controlled and let winning trades run.</p></details>
+        <details><summary>Why is it free with IC Markets?</summary><p>We are an IC Markets partner. IC Markets pays us a commission from trading on accounts opened through our link, which is how we can offer the robot for free.</p></details>
+        <details><summary>Do I need to keep my computer on?</summary><p>No. CTP runs in the cloud, so it keeps trading when your phone or computer is off.</p></details>
+      </div>
+      <p class="fade-up ctp-disclaimer">Trading forex and gold carries a high level of risk and you can lose money. Results are not guaranteed and nothing on this page is financial advice. CTP Adaptive AI is an IC Markets partner and receives a commission from IC Markets on accounts opened through our link. <a href="https://ctp-api-production.up.railway.app/terms" target="_blank" rel="noopener">Read the full Terms of Service &amp; Risk Disclosure</a>.</p>
     </div>
   </section>
 
@@ -1721,6 +1800,9 @@ function switchProduct(key, skipScroll) {
 (function initProduct(){
   let saved = 'commercialtech';
   try { saved = localStorage.getItem('ctp_product') || 'commercialtech'; } catch(e){}
+  // Direct link for CTP (TikTok etc.): /ctp, ?p=ctp or #ctp opens the CTP page
+  const path = location.pathname.replace(/\/+$/, '').toLowerCase();
+  if (path === '/ctp' || /[?&]p=ctp\b/i.test(location.search) || location.hash === '#ctp') saved = 'ctpadaptiveai';
   switchProduct(saved, true);
 })();
 
